@@ -2,6 +2,10 @@
 
 Recreate the opening of “Can machines think?” using the supplied clips, or generate your own typewriter shot with Higgsfield.
 
+## Plan the documentary
+
+Open the [planning worksheet](planning-worksheet.md) to choose an angle, check sources, outline the film and turn the first scene into three shots.
+
 ## Try the edit first
 
 You can use the practice clips without a Higgsfield account or credits.
