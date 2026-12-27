@@ -99,15 +99,15 @@ Compare the takes at the same timestamp. Keep the clearest key presses, then cut
 
 ## 7. Swap the opening shot with Python
 
-[Download the practice folder](https://raw.githubusercontent.com/dataprofessor/higgsfield/main/ai-documentary/Scene-01-practice.zip) and unzip it. It contains the script and all three input videos.
+At the [repository root](https://github.com/dataprofessor/higgsfield), choose **Code → Download ZIP**. Unzip the download and open `higgsfield-main/ai-documentary/practice`. The [practice folder](practice/) contains the script and three input videos.
 
 [Watch the earlier take](comparison/before.mp4) and [the finished practice cut](comparison/after.mp4). At 3.5 seconds, look between “Can” and “think” in the first video. The missing word pops in late. Choosing a different paper take solves that problem. The script below changes only the opening keyboard shot. [See the comparison and checks](comparison/README.md).
 
-Like the sound of one take and the hands from another? [Open the tested swap.py](swap.py) and use **Download raw file** to save it, or use the copy in the Scene 1 practice folder. Python chooses the take. FFmpeg joins the pictures and keeps the typing audio.
+Like the sound of one take and the hands from another? [Open the tested swap.py](practice/swap.py). Python chooses the take. FFmpeg joins the pictures and keeps the typing audio.
 
 ### Recreate the edit in Codex
 
-Make a fresh folder with copies of `natural.mp4`, `precision.mp4` and `typing.mp4` from the practice pack. Open that folder in Codex, start a new chat and paste this prompt. Review the proposed changes and commands before granting permission.
+Make a fresh folder with copies of `natural.mp4`, `precision.mp4` and `typing.mp4` from the practice folder. Open that folder in Codex, start a new chat and paste this prompt. Review the proposed changes and commands before granting permission.
 
 ```text
 Create swap.py in this folder using Python and FFmpeg.

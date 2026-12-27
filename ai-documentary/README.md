@@ -10,9 +10,11 @@ Open the [planning worksheet](planning-worksheet.md) to choose an angle, check s
 
 You can use the practice clips without a Higgsfield account or credits.
 
-1. [Download the practice ZIP](https://raw.githubusercontent.com/dataprofessor/higgsfield/main/ai-documentary/Scene-01-practice.zip) and unzip it.
+1. At the [repository root](https://github.com/dataprofessor/higgsfield), click the green **Code** button and choose **Download ZIP**. Extract `higgsfield-main.zip`.
 2. Install [Python 3](https://www.python.org/downloads/) and [FFmpeg](https://ffmpeg.org/download.html) with `libx264` if needed.
-3. Open a terminal in the extracted `Scene-01-practice` folder, where you’ll find [swap.py](swap.py) and three MP4 files. Run each command on its own line.
+3. In VS Code, choose **File → Open Folder** and open `higgsfield-main/ai-documentary/practice`. Choose **Terminal → New Terminal** and run each command below.
+
+Prefer individual files? Save [swap.py](practice/swap.py), [natural.mp4](practice/natural.mp4), [precision.mp4](practice/precision.mp4) and [typing.mp4](practice/typing.mp4) together in one [practice folder](practice/).
 
 ```sh
 python3 swap.py natural
