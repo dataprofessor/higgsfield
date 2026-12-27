@@ -99,6 +99,10 @@ Compare the takes at the same timestamp. Keep the clearest key presses, then cut
 
 ## 7. Swap the opening shot with Python
 
+[Download the practice folder](https://raw.githubusercontent.com/dataprofessor/higgsfield/main/ai-documentary/Scene-01-practice.zip) and unzip it. It contains the script and all three input videos.
+
+[Watch the earlier take](comparison/before.mp4) and [the finished practice cut](comparison/after.mp4). At 3.5 seconds, look between “Can” and “think” in the first video. The missing word pops in late. Choosing a different paper take solves that problem. The script below changes only the opening keyboard shot. [See the comparison and checks](comparison/README.md).
+
 Like the sound of one take and the hands from another? [Open the tested swap.py](swap.py) and use **Download raw file** to save it, or use the copy in the Scene 1 practice folder. Python chooses the take. FFmpeg joins the pictures and keeps the typing audio.
 
 ### Recreate the edit in Codex
