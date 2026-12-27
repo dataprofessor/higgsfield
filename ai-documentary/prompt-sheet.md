@@ -96,3 +96,34 @@ Keep the original take available for comparison.
 ```
 
 Compare the takes at the same timestamp. Keep the clearest key presses, then cut to the paper as the typist finishes “Can”. If the sound from another take fits better, keep it on a separate audio track.
+
+## 7. Swap the opening shot with Python
+
+Like the sound of one take and the hands from another? [Open the tested swap.py](swap.py) and use **Download raw file** to save it, or use the copy in the Scene 1 practice folder. Python chooses the take. FFmpeg joins the pictures and keeps the typing audio.
+
+### Recreate the edit in Codex
+
+Make a fresh folder with copies of `natural.mp4`, `precision.mp4` and `typing.mp4` from the practice pack. Open that folder in Codex, start a new chat and paste this prompt. Review the proposed changes and commands before granting permission.
+
+```text
+Create swap.py in this folder using Python and FFmpeg.
+Choose natural.mp4, precision.mp4 or mine.mp4 by name.
+Fit the first 36 keyboard frames into 40 frames at 30 fps.
+Then use frames 40 through 122 of typing.mp4.
+Keep the full audio from typing.mp4. Save a 4.1-second
+1280 × 720 video as cut-<name>.mp4. Preserve the inputs.
+Test natural and precision. Check the duration and audio.
+```
+
+The prompt describes the edit. Generated code can differ from the tested file. The supplied script repeats frames at specific points to keep the taps aligned.
+
+### Run the tested version
+
+Use Python 3 and FFmpeg with libx264. Open a terminal in the folder containing the script and the clips. Move any existing `cut-natural.mp4` and `cut-precision.mp4` files you want to keep, since running these commands replaces those outputs.
+
+```sh
+python3 swap.py natural
+python3 swap.py precision
+```
+
+Compare the first 40 frames of the two outputs. From frame 40 onward, the paper should match. Listen for the same key clicks throughout. To try your own keyboard take, add a landscape clip at least 1.2 seconds long named `mine.mp4` and run `python3 swap.py mine`.
