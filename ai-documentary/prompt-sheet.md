@@ -1,6 +1,6 @@
-# From a sentence to a scene
+# Prompt Sheet
 
-**AI documentary video · Scene 1 · Data Professor**
+**Scene 1**
 
 A typist begins to type **“Can machines think?”** The camera stays on the keys for the first three letters. In the edit, we cut to the question on paper and then to [Alan Turing’s 1950 article](https://doi.org/10.1093/mind/LIX.236.433).
 
