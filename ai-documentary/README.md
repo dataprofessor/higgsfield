@@ -2,6 +2,10 @@
 
 Recreate the opening of “Can machines think?” using the supplied clips, or generate your own typewriter shot with Higgsfield.
 
+Watch [How I created an AI documentary video](https://www.youtube.com/watch?v=aywwOY2-7kI) on YouTube.
+
+Jump to [planning the story at 1:13](https://www.youtube.com/watch?v=aywwOY2-7kI&t=73s), [generating the shot at 5:04](https://www.youtube.com/watch?v=aywwOY2-7kI&t=304s) or [editing with the practice files at 7:06](https://www.youtube.com/watch?v=aywwOY2-7kI&t=426s).
+
 ## Plan the documentary
 
 Open the [planning worksheet](planning-worksheet.md) to choose an angle, check sources, outline the film and turn the first scene into three shots.
